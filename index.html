@@ -1,0 +1,317 @@
+<html lang="mr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Dipali Kusumade | Makeup & Hair Stylist</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom right, #fff0f6, #ffe6f0, #fff);
+    color: #2d2d2d;
+    scroll-behavior: smooth;
+  }
+  .sticky-bar {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 50; background: linear-gradient(to right, #9d174d, #db2777, #ec4899);
+    color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    padding: 0.6rem 1rem; transform: translateY(-100%);
+    animation: slideDown 0.8s ease forwards;
+  }
+  @keyframes slideDown { to { transform: translateY(0); } }
+  .fancy-font { font-family: 'Great Vibes', cursive; font-size: 1.8rem; letter-spacing: 1px; }
+  .shine {
+    background: linear-gradient(90deg, #fff, #f9a8d4, #fff);
+    background-size: 200% auto;
+    animation: shine 2s linear infinite;
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  @keyframes shine { to { background-position: 200% center; } }
+  .tagline { font-size: 0.85rem; color: #ffe4ef; font-style: italic; height: 1rem; }
+  .fade-up { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+  .whatsapp-float {
+    position: fixed; width: 60px; height: 60px; bottom: 25px; right: 25px;
+    background-color: #25d366; color: white; border-radius: 50%;
+    text-align: center; font-size: 30px; box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    z-index: 100; display: flex; align-items: center; justify-content: center;
+    transition: transform 0.3s ease;
+  }
+  .whatsapp-float:hover { transform: scale(1.1); }
+  .scroll-container {
+    display: flex; overflow-x: auto; gap: 1rem; scroll-behavior: smooth;
+    padding-bottom: 10px; scroll-snap-type: x mandatory;
+  }
+  .scroll-container::-webkit-scrollbar { display: none; }
+  .scroll-item {
+    flex: 0 0 auto; scroll-snap-align: center; min-width: 220px;
+    background: white; border-radius: 1rem; box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  .scroll-item:hover {
+    transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+</style>
+</head>
+<body>
+
+<!-- Sticky Header -->
+<div class="sticky-bar flex justify-between items-center">
+  <div class="flex flex-col leading-tight">
+    <h1 class="fancy-font shine">Dipali Kusumade</h1>
+    <span class="tagline" id="tagline"></span>
+  </div>
+  <a href="tel:8767827191" class="flex items-center gap-2 bg-white/80 hover:bg-white/30 text-white font-semibold px-4 py-2 rounded-full transition">
+     <i data-lucide="phone"></i> <span class="hidden sm:inline">Call Now</span>
+  </a>
+</div>
+
+<!-- Hero -->
+<section class="text-center pt-28 pb-16 px-4 bg-gradient-to-br from-pink-700 via-pink-500 to-pink-300 text-white fade-up">
+  <h1 class="text-5xl md:text-6xl font-extrabold shine mb-3">Makeup &amp; Hair Styling</h1>
+  <h2 class="fancy-font text-5xl md:text-6xl mb-2">Dipali Kusumade</h2>
+  <p class="mt-4 text-lg opacity-90">प्रत्येक प्रसंगासाठी परिपूर्ण लूक आणि ग्लॅमरस अनुभव ✨</p>
+  <a href="tel:8767827191" class="inline-block mt-6 bg-white text-pink-700 px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-pink-50 transition">
+    📞 कॉल करा: 8767827191
+  </a>
+</section>
+
+  
+<!-- Gallery -->
+<section class="py-12 px-4 fade-up">
+  <h3 class="text-3xl font-bold text-center text-pink-700 mb-8">📸 आमचे काही खास लूक</h3>
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+    <img class="rounded-2xl shadow-lg hover:scale-105 transition duration-300" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCj-l1mRRKIEL0yfefi0GQiGbTFEzYCkNFgMM1Ln4nyLx0C2i6cUsy4D9PejrdIlhejdXLIQdArm4iMwOkLMMpo6hgrJIfsVgxxzsPs-1JTJuaYp6_F4ycRaMpzDNL9SQGh9YesE5BVRiMh7lP6JiuJPwsk8rYVA8DlK6CxOJntZkwTzYA0z6ZgJZ_EQIt/s600/c734306_50548.png;q=80" />
+    <img class="rounded-2xl shadow-lg hover:scale-105 transition duration-300" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQez2A9Abey_sASpeYaMV9ZesWzYq-j0-aFX79vaYF5BhFFBhQiRuvspaF8-KVEoF9E_0mJOhC1BLDeUb-c5WOuKP6YcrqB2wElLUKoFlaB7cjUlEoRT53GU45lzh9n9pvjq6Ad6V1agnCxGymHgi4dyskQavliARwM5PUCaTmiKrc_FBOFnVd8neSM1h8/s920/Royal%20Marathi%20Bridal%20Makeup.jfif" />
+    <img class="rounded-2xl shadow-lg hover:scale-105 transition duration-300" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCI18OB6FA9u-Cv8Yb4fUnUq95rKnpeQbaVesap2C8veEmkfthBZXXv2zRVMOZl0WvGTg6IychOP7-yunJ5roqLDyGk8C7C8mc1NuYaDbHg-lHSmWebtCK0N0iIOklj49q4k4-VouDu1I2wAtsEb2PD2qixkjUGJSwQcpJbgCJGUgZyc8KA1mwL7mqsvm-/s917/Barshi.png;q=80" />
+    <img class="rounded-2xl shadow-lg hover:scale-105 transition duration-300" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-TnQChK_EiXqgkd2_rwO3-cJ4yl-HfayNDrUfsnfuk7Vm_z5dg344H7TmV-cXW7vjOJSmrlFEdGn5zR7yFKkWh_trXZor64to67BitjBBSs-ySsvmhyphenhyphen9O_46d_GSkvIyYm-GVzIwlzCZXflmOeGo7fKHHCK3m6DtDqsIWwuM48bXxQ9D111TvJGtSOkrb/s1312/de64cb424116904628a7505928cbd2c5.jpg;q=80" />
+  </div>
+</section>
+  
+<!-- Hero Section -->
+<section class="pt-28 pb-12 text-center fadeInUp">
+  <h2 class="text-3xl font-bold mb-2 text-pink-600">Makeup & Hair Artist</h2>
+  <p class="text-gray-600 mb-4">Enhancing your beauty with elegance & perfection.</p>
+  <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg" alt="Makeup Hero" class="mx-auto rounded-2xl shadow-lg w-11/12 md:w-2/3" />
+</section>
+
+<!-- Makeup Types -->
+<section class="py-10 fadeInUp">
+  <h3 class="text-2xl font-semibold text-center text-pink-600 mb-4">Makeup Types</h3>
+  <div class="slider flex overflow-x-auto space-x-4 px-4">
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Bridal Makeup</h4>
+      <p class="text-sm text-gray-500">Classic look for your special day.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/2080525/pexels-photo-2080525.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Party Makeup</h4>
+      <p class="text-sm text-gray-500">Perfect glam for parties & events.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/336372/pexels-photo-336372.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">HD Makeup</h4>
+      <p class="text-sm text-gray-500">Smooth and high-definition finish.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/2892259/pexels-photo-2892259.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Airbrush Makeup</h4>
+      <p class="text-sm text-gray-500">Light, flawless & long-lasting glow.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/2892259/pexels-photo-2892259.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Engagement Makeup</h4>
+      <p class="text-sm text-gray-500">Soft romantic look for your big moment.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Portfolio Makeup</h4>
+      <p class="text-sm text-gray-500">Stylized look for shoots and modeling.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Hair Style Types -->
+<section class="py-10 fadeInUp bg-pink-50">
+  <h3 class="text-2xl font-semibold text-center text-pink-600 mb-4">Hair Style Types</h3>
+  <div class="slider flex overflow-x-auto space-x-4 px-4">
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Bridal Bun</h4>
+      <p class="text-sm text-gray-500">Traditional elegant wedding bun.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/2892259/pexels-photo-2892259.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Curls & Waves</h4>
+      <p class="text-sm text-gray-500">Soft flowing curls with volume.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Braided Styles</h4>
+      <p class="text-sm text-gray-500">Creative and elegant braids.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Messy Bun</h4>
+      <p class="text-sm text-gray-500">Trendy casual yet graceful look.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/336372/pexels-photo-336372.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Straight Hair Look</h4>
+      <p class="text-sm text-gray-500">Smooth straight shine style.</p>
+    </div>
+    <div class="flex-shrink-0 w-72 bg-white rounded-2xl shadow-md p-4 text-center">
+      <img src="https://images.pexels.com/photos/2080525/pexels-photo-2080525.jpeg" class="w-full h-48 rounded-xl object-cover" />
+      <h4 class="mt-2 font-semibold">Ponytail Glam</h4>
+      <p class="text-sm text-gray-500">High pony with sleek finish.</p>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="py-16 px-6 text-center bg-gradient-to-br from-gray-900 via-gray-800 to-gray-700 text-white fade-up">
+  <h3 class="text-3xl font-bold mb-4 text-pink-300">✨ आमच्याबद्दल ✨</h3>
+  <p class="max-w-3xl mx-auto text-lg leading-relaxed">
+    दिपाली कुसुमडे या अनुभवी मेकअप आणि हेअर स्टायलिस्ट असून, त्यांनी अनेक वधू आणि मॉडेल्सना त्यांच्या खास दिवसासाठी आकर्षक लूक दिला आहे.  
+    ब्रायडल, पार्टी, फेस्टिव्हल आणि फोटोशूट साठी परिपूर्ण मेकअप आणि हेअरस्टाइलिंग ही त्यांची खासियत आहे.
+  </p>
+</section>
+
+<!-- Booking Form -->
+<section class="py-16 px-6 bg-gradient-to-br from-gray-800 via-gray-900 to-black text-white text-center fade-up">
+  <h3 class="text-3xl font-bold mb-6 text-pink-400">💬 बुकिंग फॉर्म</h3>
+  <p class="text-gray-300 mb-8">खालील माहिती भरा आणि थेट WhatsApp वर बुकिंग पाठवा.</p>
+  <div class="max-w-md mx-auto bg-white/10 backdrop-blur-md rounded-2xl p-6 shadow-xl">
+    <form id="bookingForm" class="space-y-4">
+      <div>
+        <label class="block mb-1 text-left text-sm text-pink-300">नाव</label>
+        <input id="name" type="text" required placeholder="तुमचं नाव" class="w-full p-3 rounded-lg bg-white/20 text-white placeholder-gray-300 focus:outline-none" />
+      </div>
+      <div>
+        <label class="block mb-1 text-left text-sm text-pink-300">तारीख</label>
+        <input id="date" type="date" required class="w-full p-3 rounded-lg bg-white/20 text-white focus:outline-none" />
+      </div>
+      <div>
+        <label class="block mb-1 text-left text-sm text-pink-300">सेवा निवडा</label>
+        <select id="service" required class="w-full p-3 rounded-lg bg-white/20 text-white focus:outline-none">
+          <option value="">सेवा निवडा</option>
+          <option>ब्रायडल मेकअप</option>
+          <option>पार्टी मेकअप</option>
+          <option>फोटोशूट मेकअप</option>
+          <option>ब्रायडल हेअर स्टाइलिंग</option>
+          <option>पार्टी हेअर स्टाइलिंग</option>
+          <option>कॅज्युअल हेअर स्टाइलिंग</option>
+        </select>
+      </div>
+      <button type="submit" class="w-full bg-pink-600 hover:bg-pink-700 text-white font-semibold py-3 rounded-full transition">
+        💌 WhatsApp वर पाठवा
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-6 text-center bg-gray-900 text-gray-300">
+  <p>© 2025 Dipali Kusumade Makeup & Hair Stylist | सर्व हक्क राखीव 💖</p>
+</footer>
+
+<!-- WhatsApp Floating -->
+<a href="https://wa.me/918767827191?text=नमस्कार%20दीपाली%20मॅडम,%20मला%20मेकअप%20किंवा%20हेअर%20स्टाइलिंग%20साठी%20बुकिंग%20करायची%20आहे!" target="_blank" aria-label="WhatsApp" class="whatsapp-float">
+  <i data-lucide="message-circle"></i>
+</a>
+
+<script>
+  lucide.createIcons();
+
+  // Scroll fade animation
+  const elements = document.querySelectorAll('.fade-up');
+  const showOnScroll = () => {
+    elements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) el.classList.add('visible');
+    });
+  };
+  window.addEventListener('scroll', showOnScroll);
+  window.addEventListener('load', showOnScroll);
+
+  // Tagline typing loop
+  const tagline = document.getElementById("tagline");
+  const texts = [
+    "Makeup & Hair Stylist (Bookings Open Now)",
+   
+  ];
+  let i = 0, j = 0, current = "", isDeleting = false;
+
+  function type() {
+    current = texts[i];
+    tagline.textContent = current.substring(0, j);
+    if (!isDeleting && j++ === current.length) {
+      isDeleting = true;
+      setTimeout(type, 1800);
+    } else if (isDeleting && j-- === 0) {
+      isDeleting = false;
+      i = (i + 1) % texts.length;
+      setTimeout(type, 300);
+    } else {
+      setTimeout(type, isDeleting ? 40 : 80);
+    }
+  }
+  type();
+  
+  // Auto-scroll sliders (desktop + mobile)
+document.querySelectorAll('.slider').forEach(slider => {
+  let scrollAmount = 0;
+  let paused = false;
+
+  let autoScroll = setInterval(() => {
+    if (!paused) {
+      scrollAmount += 300;
+      if (scrollAmount >= slider.scrollWidth - slider.clientWidth) scrollAmount = 0;
+      slider.scrollTo({ left: scrollAmount, behavior: 'smooth' });
+    }
+  }, 2000);
+
+  // Pause while touching/swiping
+  slider.addEventListener('touchstart', () => paused = true);
+  slider.addEventListener('touchend', () => paused = false);
+  slider.addEventListener('mouseenter', () => paused = true);
+  slider.addEventListener('mouseleave', () => paused = false);
+});
+  
+
+// ✅ WhatsApp booking form (English version)
+document.getElementById("bookingForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const date = document.getElementById("date").value;
+  const service = document.getElementById("service").value;
+
+  if (!name || !date || !service) {
+    alert("Please fill all fields before submitting!");
+    return;
+  }
+
+  const message =
+`Hello Dipali Madam 🌸
+My Name: ${name}
+Selected Service: ${service}
+Preferred Date: ${date}
+
+Please confirm my booking. Thank you! 💖`;
+
+  const phone = "918767827191"; // Keep country code, no '+'
+  const waUrl = "https://api.whatsapp.com/send?phone=" + phone + "&text=" + encodeURIComponent(message);
+
+  // Open WhatsApp
+  window.open(waUrl, "_blank");
+
+  // Clear form
+  document.getElementById("bookingForm").reset();
+});
+</script>
+</body>
+</html>
